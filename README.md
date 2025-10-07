@@ -1,5 +1,5 @@
 # Multithreaded Chat Server
-A multithreaded hashtag based messaging system with server and client components.
+A multithreaded hashtag based messaging system with server and client components. Uses TCP protocol.
 
 ## How to use
 Start the server:
